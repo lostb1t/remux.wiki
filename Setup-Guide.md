@@ -106,21 +106,6 @@ https://github.com/lostb1t/Gelato/blob/6c5c749ebae7787fe886f2580b959dea17190ac2/
 
 ---
 
-## Troubleshooting
-
-**Issue:** "No streams found"  
-→ Verify your Debrid token is valid and has active cache  
-→ Check that your stream provider addon is enabled
-
-**Issue:** Search not working  
-→ Confirm search catalogs are enabled in your search addon  
-→ Check addon logs if self-hosting
-
-**Need logs?**  
-If self-hosting, check container logs: `docker logs [container-name]`
-
----
-
 ## Need Help?
 
 - 📖 **AIOStreams Docs:** https://docs.aiostreams.viren070.me/
