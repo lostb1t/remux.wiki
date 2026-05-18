@@ -58,8 +58,12 @@ The Remux dashboard will be accessible at `http://localhost:3000` (or your custo
 ### 1. Set Your Server Name
 Enter a name for your Remux instance. This identifies your server.
 
+![Server Name Setup](https://github.com/user-attachments/assets/c76d3120-de78-4f57-a5cb-b0be2347d2a8)
+
 ### 2. Create Your Admin Account
 Set up your admin credentials for dashboard access.
+
+![Create Admin Account](https://github.com/user-attachments/assets/ab0d2e4a-8523-4d1a-87a2-5855d871edaf)
 
 ### 3. Click Finish
 You'll be redirected to the main dashboard.
@@ -71,8 +75,16 @@ You'll be redirected to the main dashboard.
 ### Add the Addon
 
 1. From the left sidebar, click **Addons**
+
+![Addons Panel](https://github.com/user-attachments/assets/ef608825-eb25-46f1-bfd0-f9e91b764d1f)
+
 2. Click **New Addon**
+
+![New Addon Button](https://github.com/user-attachments/assets/65effeca-2963-4e31-b3dd-21a412b4ef40)
+
 3. Select **Stremio Addon** and click **Configure**
+
+![Stremio Addon Selection](https://github.com/user-attachments/assets/47df69ef-1030-4849-bb95-45511d2ca979)
 
 ### Configure AIOStreams
 
@@ -80,6 +92,8 @@ You'll be redirected to the main dashboard.
 2. **Manifest URL:** Paste your AIOStreams `manifest.json` URL
    - Example: `https://aiostreams.elfhosted.com/manifest.json`
 3. Click **Create**
+
+![AIOStreams Configuration](https://github.com/user-attachments/assets/8b0a39c1-d753-416a-9d61-20af837072f9)
 
 The addon will now appear in your addons list.
 
@@ -89,6 +103,9 @@ The addon will now appear in your addons list.
 
 1. Click **Jellyfin Web** in the bottom of the left sidebar
    - This launches the bundled web player
+
+![Jellyfin Web Button](https://github.com/user-attachments/assets/16f290c6-9257-42fe-8bc0-bb71d8206df1)
+
 2. Click the **search icon** in the top-right corner
 3. Search for content (movie, TV show, etc.)
 4. Attempt playback
