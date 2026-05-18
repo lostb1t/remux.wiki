@@ -133,15 +133,6 @@ You should see search results from AIOStreams and playback should work.
 
 ---
 
-## Next Steps
-
-- Add more Stremio addons as needed
-- Configure user accounts and access controls
-- Set up remote access with a reverse proxy (nginx, Cloudflare Tunnel, etc.)
-- Explore Remux media library features
-
----
-
 ## Useful Commands
 
 ```bash
