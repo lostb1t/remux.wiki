@@ -50,7 +50,7 @@ remember to scroll down and enable the search function
 <br>
 <br>
 
-**LESS IS MORE FOR ADDONS AND CATALOGS**  the more addons and catalogs you install and enable, the slower the performance and increase the likelihood of an addon having issues and affecting Gelato
+**LESS IS MORE FOR ADDONS AND CATALOGS**
 
 
 
