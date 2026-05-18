@@ -1,67 +1,128 @@
-## Basic Setup
+# AIOStreams Setup Guide
 
-**STEP ONE**
+## Overview
 
-Setup an aiostreams manifest. You can selfhost or use a public instance, for example: https://aiostreams.elfhosted.com/stremio/configure Note: Only AIOStreams is supported.
+AIOStreams is a Stremio addon that requires proper configuration to function. This guide walks through the essential setup steps.
 
-Note: Self-Hosting is ideal as you are in control, and pulling logs for troubleshooting is possible. See: https://docs.aiostreams.viren070.me/getting-started/deployment/
+> **Note:** Only AIOStreams is supported for this configuration method.
 
+---
 
-In the AIOstreams settings you need to enable:
+## Step 1: Set Up Your AIOStreams Manifest
 
-**A.** A Debrid provider (or Usenet) - Click on the cog wheel and input your debrid token. **Mandatory** 
+Choose one of the following options:
 
-<img width="1800" height="843" alt="Screenshot From 2025-10-31 10-12-53" src="https://github.com/user-attachments/assets/b992126d-b468-4945-93a1-c9eb03b088c6" />
+### Option A: Use a Public Instance
+Use the hosted AIOStreams instance:  
+**https://aiostreams.elfhosted.com/stremio/configure**
 
+### Option B: Self-Host (Recommended)
+Self-hosting gives you full control and access to logs for troubleshooting.
 
-<br>
-<br>
-<br>
----------------------
+📚 **Deployment Guide:** https://docs.aiostreams.viren070.me/getting-started/deployment/
 
+---
 
-**B.** A search capable addon (TMDB or AIOMetadata are recommended) **NB: NOT the TMDB collections addon.**  make sure the search catalogs are enabled.
+## Step 2: Configure Your AIOStreams Settings
 
-<img width="582" height="787" alt="Screenshot From 2025-10-31 10-27-57" src="https://github.com/user-attachments/assets/50e585f7-1c77-4fc4-8d6e-447718438a5e" />
+Navigate to the AIOStreams settings and configure the three essential components below:
 
-<br>
+### A. Add a Debrid Provider (Mandatory)
 
+This provides access to cached torrents and streams.
 
-remember to scroll down and enable the search function
+1. Click the **settings cog icon** ⚙️
+2. Enter your **Debrid token** (Real-Debrid, Alldebrid, Torbox, etc.)
+3. Save your configuration
 
+> **Alternative:** If not using Debrid, you can configure **Usenet** instead, though Debrid is preferred.
 
+---
 
-<img width="1700" height="613" alt="Screenshot From 2025-10-31 10-28-47" src="https://github.com/user-attachments/assets/0374231a-420f-4cad-83c0-93fee875e132" />
+### B. Enable a Search Addon (Required)
 
-.......................................
-<br>
-<br>
-**C.** Another addon that provides the actual streams. e.g Comet, Mediafusion etc
+Add a search-capable addon to discover content.
 
-<img width="1700" height="613" alt="Screenshot From 2025-10-31 10-31-43" src="https://github.com/user-attachments/assets/3d28d725-41d9-4e32-984f-225b509c5f69" />
-<br>
-<br>
-<img width="628" height="653" alt="Screenshot From 2025-10-31 10-31-59" src="https://github.com/user-attachments/assets/90b17e53-69c4-4ede-a0ab-e90e9eea2f9d" />
+**Recommended options:**
+- **TMDB** (via TMDB addon)
+- **AIOMetadata**
 
+⚠️ **Important:** Do NOT use the TMDB Collections addon—use the standard TMDB addon instead.
 
-<br>
-<br>
-<br>
+**Configuration steps:**
+1. Add your chosen search addon
+2. Enable the **search catalogs** in the addon settings
+3. Scroll down and confirm the **search function is enabled**
 
-**LESS IS MORE FOR ADDONS AND CATALOGS**
+---
 
+### C. Add a Stream Provider Addon
 
+Add an addon that provides the actual streaming links.
 
-<br>
-<br>
-<br>
-Alternatively you can import the [[starter config:  https://github.com/lostb1t/Gelato/blob/6c5c749ebae7787fe886f2580b959dea17190ac2/aiostreams-config.json
- 
+**Recommended options:**
+- Comet
+- Mediafusion
+- Torrentio
+- Other stream-providing addons
 
+**Configuration steps:**
+1. Add your chosen provider addon
+2. Configure any required settings or API keys
+3. Ensure the addon is enabled
 
-<br>
-<br>
-<br>
-Remember to enable your debrid providers under services after importing the config.
+---
 
-____________________________________________________________________________________________________
+## Configuration Tips
+
+### Less is More
+- **Don't overload** with multiple addons and catalogs
+- Start with one search addon and one stream provider
+- Add more only if needed for better results
+
+### Quick Start: Use a Pre-Built Config
+Import the starter configuration to skip manual setup:
+
+```
+https://github.com/lostb1t/Gelato/blob/6c5c749ebae7787fe886f2580b959dea17190ac2/aiostreams-config.json
+```
+
+**After importing:**
+1. Navigate to AIOStreams settings
+2. Go to the **Services** section
+3. Enable your Debrid provider with your token
+4. Verify all addons are active
+
+---
+
+## Summary Checklist
+
+- [ ] AIOStreams manifest configured (public or self-hosted)
+- [ ] Debrid provider added and token entered
+- [ ] Search addon enabled (TMDB or AIOMetadata)
+- [ ] Search catalogs enabled in addon settings
+- [ ] Stream provider addon added and enabled
+- [ ] (Optional) Pre-built config imported and Debrid provider re-enabled
+
+---
+
+## Troubleshooting
+
+**Issue:** "No streams found"  
+→ Verify your Debrid token is valid and has active cache  
+→ Check that your stream provider addon is enabled
+
+**Issue:** Search not working  
+→ Confirm search catalogs are enabled in your search addon  
+→ Check addon logs if self-hosting
+
+**Need logs?**  
+If self-hosting, check container logs: `docker logs [container-name]`
+
+---
+
+## Need Help?
+
+- 📖 **AIOStreams Docs:** https://docs.aiostreams.viren070.me/
+- 🐛 **Report Issues:** Check the AIOStreams GitHub repository
+- 💬 **Community:** Stremio Discord and subreddit communities
