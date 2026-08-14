@@ -10,9 +10,16 @@ Remux is an extensible media platform built around addons, tasks, and configurab
 
 ---
 
+
+
 ## A. Addons
 
 Remux ships with the **TMDB Addon** enabled by default. All additional functionality is added through addons.
+
+Global Addons apply to all user accounts.
+
+User Addons apply to specified users.   This can be useful for using separate manifests or addons per user.
+
 
 <img width="1902" height="928" alt="Addons overview" src="https://github.com/user-attachments/assets/dc426d6b-d798-4725-ab2e-cbbb572d5826" />
 
@@ -24,6 +31,9 @@ Select the addons that provide the functionality you'd like to add to Remux, the
 > Addons follow a priority ranking system, ordered left to right starting from the first row. If you want search results and catalogs from one addon to take priority over another, use the arrows to reorder the addons and give your preferred addon higher priority.
 
 ---
+
+
+
 
 ## B. Tasks
 
@@ -37,6 +47,9 @@ For example, after creating libraries or adding IPTV playlists, you must run the
 
 ---
 
+
+
+
 ## C. Content
 
 Remux's content model is built around **infinitely extensible Collections**, sourced from addons and displayed in a variety of ways.
@@ -47,11 +60,15 @@ You can import lists from **AIOStreams**, **AIOMetadata**, or most Stremio-compa
 
 <img width="462" height="863" alt="Content collections" src="https://github.com/user-attachments/assets/8cb6f201-3b22-4fad-8128-4ac4a5954115" />
 
+
+
 **Note:** Collections with the **"Promote to Library"** toggle enabled are displayed as individual libraries and rows in the Web UI. The order in which these appear is managed under **User Settings → Home**.
 
 <img width="1909" height="895" alt="Home settings — order 2" src="https://github.com/user-attachments/assets/2a7d075c-a1e9-4eb1-9799-734f561a4f48" />
 
 <img width="1909" height="895" alt="Home settings — order 1" src="https://github.com/user-attachments/assets/24c6fe6f-7b87-4684-9956-8f536b4a27f0" />
+
+
 
 
 ### Media Kind & Collection Kind
@@ -61,6 +78,8 @@ The **Media Kind** and **Collection Kind** determine what content is added to ea
 <img width="464" height="378" alt="Media Kind settings" src="https://github.com/user-attachments/assets/65f5944d-48b2-424e-9156-65aa2e2cc9e9" />
 <img width="464" height="378" alt="Collection Kind settings" src="https://github.com/user-attachments/assets/987c1bea-02a3-41eb-8d52-a5453f4f191c" />
 
+
+
 ### Media Filters
 
 Media Filters let you further drill down the specific content shown in each collection, according to your preferences.
@@ -68,6 +87,9 @@ Media Filters let you further drill down the specific content shown in each coll
 <img width="447" height="658" alt="Media filters" src="https://github.com/user-attachments/assets/b5633ec6-7d74-4141-b417-2d2207d645f2" />
 
 ---
+
+
+
 
 ## D. IPTV
 
@@ -80,6 +102,9 @@ The IPTV workflow follows three steps:
 <img width="1907" height="466" alt="IPTV channel management" src="https://github.com/user-attachments/assets/35d5f108-29fd-4b78-8f90-3331e292045a" />
 
 ---
+
+
+
 
 ## E. Streaming
 
@@ -99,6 +124,9 @@ Remux adds the ability to further **group** stream results. Streams can be filte
 
 <img width="995" height="868" alt="Stream name formatting" src="https://github.com/user-attachments/assets/5ada5ec7-4646-4e21-93d8-4aa6ed6c4b7c" />
 <img width="246" height="183" alt="Stream group example" src="https://github.com/user-attachments/assets/e91852e7-22c8-4dd0-95c8-ed0fe950acd9" />
+
+
+
 
 ### Stream Probing & Fallback
 
